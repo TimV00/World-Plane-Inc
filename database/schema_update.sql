@@ -8,7 +8,7 @@ CREATE TABLE seat_inventory (
     seat_inventory_id BIGINT NOT NULL AUTO_INCREMENT,
     flight_key VARCHAR(64) NOT NULL,
     seat_number VARCHAR(6) NOT NULL,
-    `row_number` INT NOT NULL,
+    `row_num` INT NOT NULL,
     seat_letter VARCHAR(1) NOT NULL,
     is_available TINYINT(1) NOT NULL DEFAULT 1,
     reserved_confirmation_code VARCHAR(12) NULL,

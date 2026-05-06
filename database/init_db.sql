@@ -70,7 +70,7 @@ CREATE TABLE IF NOT EXISTS seat_inventory (
   seat_inventory_id BIGINT AUTO_INCREMENT PRIMARY KEY,
   flight_key VARCHAR(64) NOT NULL,
   seat_number VARCHAR(6) NOT NULL,
-  row_number INT NOT NULL,
+  row_num INT NOT NULL,
   seat_letter VARCHAR(1) NOT NULL,
   is_available BOOLEAN NOT NULL DEFAULT TRUE,
   reserved_confirmation_code VARCHAR(12) NULL,
